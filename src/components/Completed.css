@@ -1,0 +1,25 @@
+
+.completed-page {
+  padding: 20px;
+}
+.completed-container {
+  margin-top: 20px;
+}
+.completed-item {
+  background-color: #e6f4ea;
+  border-left: 5px solid #34a853;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+.completed-item h1 {
+  font-size: 18px;
+  color: #1b5e20;
+  margin: 0;
+}
+.completed-no-todos {
+  font-size: 20px;
+  color: #777;
+  text-align: center;
+  margin-top: 50px;
+}

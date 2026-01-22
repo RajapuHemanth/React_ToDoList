@@ -1,0 +1,34 @@
+
+.todo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+}
+.todo-box input {
+  width: 260px;
+  padding: 8px 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+.todo-box input:focus {
+  border-color: #007bff;
+}
+.todo-box button {
+  padding: 8px 16px;
+  font-size: 14px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.todo-box button:hover {
+  background-color: #0056b3;
+}
+.todo-box button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}

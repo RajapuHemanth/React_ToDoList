@@ -1,0 +1,29 @@
+
+.pending-page {
+  padding: 20px;
+}
+
+.pending-container {
+  margin-top: 20px;
+}
+
+.pending-item {
+  background-color: #fff3e0;        
+  border-left: 5px solid #fb8c00;   
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.pending-item h1 {
+  font-size: 18px;
+  color: #e65100;
+  margin: 0;
+}
+
+.pending-no-todos {
+  font-size: 20px;
+  color: #777;
+  text-align: center;
+  margin-top: 50px;
+}
